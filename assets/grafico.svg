@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="420" viewBox="0 0 820 420">
+<rect width="820" height="420" fill="#f3e9d2"/>
+<rect x="24" y="24" width="772" height="372" fill="#fffaf0" stroke="#8a6d3b" stroke-width="2"/>
+<text x="48" y="66" font-family="Georgia,serif" font-size="24" fill="#4a3419">ARA 525 · Completude dos contratos da demo</text>
+<text x="48" y="92" font-family="Georgia,serif" font-size="14" fill="#7a5c2e">cláusulas típicas localizadas no texto (0–100) — leitura assistida, não parecer jurídico</text>
+<text x="48" y="164" font-family="Georgia,serif" font-size="17" fill="#4a3419">Serviços</text>
+<rect x="200" y="140" width="500" height="34" fill="#e8dcc0"/>
+<rect x="200" y="140" width="500" height="34" fill="#2e6b34"/>
+<text x="716" y="164" font-family="Georgia,serif" font-size="19" fill="#4a3419">100/100</text>
+<text x="200" y="196" font-family="Georgia,serif" font-size="13" fill="#7a5c2e">0 alerta(s) de atenção</text>
+<text x="48" y="246" font-family="Georgia,serif" font-size="17" fill="#4a3419">Locação</text>
+<rect x="200" y="222" width="500" height="34" fill="#e8dcc0"/>
+<rect x="200" y="222" width="415" height="34" fill="#b07d2b"/>
+<text x="716" y="246" font-family="Georgia,serif" font-size="19" fill="#4a3419">83/100</text>
+<text x="200" y="278" font-family="Georgia,serif" font-size="13" fill="#7a5c2e">0 alerta(s) de atenção</text>
+<text x="48" y="328" font-family="Georgia,serif" font-size="17" fill="#4a3419">Assinatura</text>
+<rect x="200" y="304" width="500" height="34" fill="#e8dcc0"/>
+<rect x="200" y="304" width="165" height="34" fill="#a83232"/>
+<text x="716" y="328" font-family="Georgia,serif" font-size="19" fill="#4a3419">33/100</text>
+<text x="200" y="360" font-family="Georgia,serif" font-size="13" fill="#7a5c2e">8 alerta(s) de atenção</text>
+<circle cx="742" cy="330" r="34" fill="none" stroke="#a83232" stroke-width="3" opacity="0.75"/>
+<text x="742" y="326" text-anchor="middle" font-family="Georgia,serif" font-size="11" fill="#a83232" opacity="0.85">CONFERIDO</text>
+<text x="742" y="342" text-anchor="middle" font-family="Georgia,serif" font-size="11" fill="#a83232" opacity="0.85">ARA 525</text>
+</svg>
